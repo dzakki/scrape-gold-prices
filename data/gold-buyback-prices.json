@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:00:44.401Z",
+  "generatedAt": "2026-12-08T01:00:43.391Z",
   "stores": [
     {
       "storeId": "iloveemas",
@@ -13,9 +13,9 @@
       "storeId": "rajaemas",
       "storeName": "Raja Emas Indonesia",
       "sourceUrl": "https://rajaemasindonesia.co.id/",
-      "status": "success",
-      "httpStatus": 200,
-      "error": null
+      "status": "failed",
+      "httpStatus": null,
+      "error": "Timeout"
     },
     {
       "storeId": "queenemas",
@@ -37,9 +37,9 @@
       "storeId": "nanogold",
       "storeName": "Nano Gold & Silver",
       "sourceUrl": "https://nanogold-silver.com/#harga",
-      "status": "failed",
-      "httpStatus": null,
-      "error": "Timeout"
+      "status": "success",
+      "httpStatus": 200,
+      "error": null
     },
     {
       "storeId": "haloemas",
@@ -58,7 +58,7 @@
       "purityPercentage": 99.9,
       "buybackPricePerGram": 2100005,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -67,7 +67,7 @@
       "purityPercentage": 99,
       "buybackPricePerGram": 2090005,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -76,7 +76,7 @@
       "purityPercentage": 95.8,
       "buybackPricePerGram": 1837257,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -85,7 +85,7 @@
       "purityPercentage": 91.6,
       "buybackPricePerGram": 1756709,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -94,7 +94,7 @@
       "purityPercentage": 87.5,
       "buybackPricePerGram": 1678079,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -103,7 +103,7 @@
       "purityPercentage": 83.3,
       "buybackPricePerGram": 1597531,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -112,7 +112,7 @@
       "purityPercentage": 79.2,
       "buybackPricePerGram": 1516983,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -121,7 +121,7 @@
       "purityPercentage": 75,
       "buybackPricePerGram": 1438353,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -130,7 +130,7 @@
       "purityPercentage": 70.8,
       "buybackPricePerGram": 1357805,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -139,7 +139,7 @@
       "purityPercentage": 66.7,
       "buybackPricePerGram": 1277258,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -148,7 +148,7 @@
       "purityPercentage": 62.5,
       "buybackPricePerGram": 1198628,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -157,7 +157,7 @@
       "purityPercentage": 58.5,
       "buybackPricePerGram": 1118080,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -166,7 +166,7 @@
       "purityPercentage": 54.2,
       "buybackPricePerGram": 1037532,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -175,7 +175,7 @@
       "purityPercentage": 50,
       "buybackPricePerGram": 958902,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -184,7 +184,7 @@
       "purityPercentage": 45.8,
       "buybackPricePerGram": 878354,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -193,7 +193,7 @@
       "purityPercentage": 41.7,
       "buybackPricePerGram": 797807,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -202,7 +202,7 @@
       "purityPercentage": 37.5,
       "buybackPricePerGram": 719177,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -211,7 +211,7 @@
       "purityPercentage": 33.3,
       "buybackPricePerGram": 638629,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -220,7 +220,7 @@
       "purityPercentage": 29.2,
       "buybackPricePerGram": 558081,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -229,7 +229,7 @@
       "purityPercentage": 25,
       "buybackPricePerGram": 479451,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -238,7 +238,7 @@
       "purityPercentage": 20.8,
       "buybackPricePerGram": 398903,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -247,7 +247,7 @@
       "purityPercentage": 16.7,
       "buybackPricePerGram": 318356,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -256,7 +256,7 @@
       "purityPercentage": 12.5,
       "buybackPricePerGram": 239726,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "iloveemas",
@@ -265,196 +265,7 @@
       "purityPercentage": 8.3,
       "buybackPricePerGram": 159178,
       "sourceUpdatedAt": "2026-12-07T07:55:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:08.259Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 24,
-      "purityPercentage": 99.9,
-      "buybackPricePerGram": 2195000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 24,
-      "purityPercentage": 99.5,
-      "buybackPricePerGram": 1982000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 23,
-      "purityPercentage": 95.8,
-      "buybackPricePerGram": 1919000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 22,
-      "purityPercentage": 91.6,
-      "buybackPricePerGram": 1726000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 21,
-      "purityPercentage": 87.5,
-      "buybackPricePerGram": 1648000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 20,
-      "purityPercentage": 83.3,
-      "buybackPricePerGram": 1570000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 19,
-      "purityPercentage": 79.2,
-      "buybackPricePerGram": 1491000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 18,
-      "purityPercentage": 75,
-      "buybackPricePerGram": 1444000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 17,
-      "purityPercentage": 70.8,
-      "buybackPricePerGram": 1357000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 16,
-      "purityPercentage": 66.7,
-      "buybackPricePerGram": 1279000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 15,
-      "purityPercentage": 62.5,
-      "buybackPricePerGram": 1178000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 14,
-      "purityPercentage": 58.5,
-      "buybackPricePerGram": 1100000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 13,
-      "purityPercentage": 54.2,
-      "buybackPricePerGram": 1019000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 12,
-      "purityPercentage": 50,
-      "buybackPricePerGram": 943000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 11,
-      "purityPercentage": 45.8,
-      "buybackPricePerGram": 863000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 10,
-      "purityPercentage": 41.7,
-      "buybackPricePerGram": 786000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 9,
-      "purityPercentage": 37.5,
-      "buybackPricePerGram": 708000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 8,
-      "purityPercentage": 33.3,
-      "buybackPricePerGram": 629000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 7,
-      "purityPercentage": 29.2,
-      "buybackPricePerGram": 550000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 6,
-      "purityPercentage": 25,
-      "buybackPricePerGram": 475000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
-    },
-    {
-      "storeId": "rajaemas",
-      "storeName": "Raja Emas Indonesia",
-      "karat": 5,
-      "purityPercentage": 20.8,
-      "buybackPricePerGram": 397000,
-      "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:13.195Z"
+      "scrapedAt": "2026-12-08T01:00:08.216Z"
     },
     {
       "storeId": "queenemas",
@@ -463,7 +274,7 @@
       "purityPercentage": 99.99,
       "buybackPricePerGram": 2135147,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -472,7 +283,7 @@
       "purityPercentage": 99,
       "buybackPricePerGram": 2124762,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -481,7 +292,7 @@
       "purityPercentage": 95.8,
       "buybackPricePerGram": 1932598,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -490,7 +301,7 @@
       "purityPercentage": 91.6,
       "buybackPricePerGram": 1784841,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -499,7 +310,7 @@
       "purityPercentage": 87.5,
       "buybackPricePerGram": 1705145,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -508,7 +319,7 @@
       "purityPercentage": 83.3,
       "buybackPricePerGram": 1623062,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -517,7 +328,7 @@
       "purityPercentage": 79.2,
       "buybackPricePerGram": 1541459,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -526,7 +337,7 @@
       "purityPercentage": 75,
       "buybackPricePerGram": 1461936,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -535,7 +346,7 @@
       "purityPercentage": 70.8,
       "buybackPricePerGram": 1380076,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -544,7 +355,7 @@
       "purityPercentage": 66.7,
       "buybackPricePerGram": 1297725,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -553,7 +364,7 @@
       "purityPercentage": 62.5,
       "buybackPricePerGram": 1219163,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -562,7 +373,7 @@
       "purityPercentage": 58.5,
       "buybackPricePerGram": 1136236,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -571,7 +382,7 @@
       "purityPercentage": 54.2,
       "buybackPricePerGram": 1054820,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -580,7 +391,7 @@
       "purityPercentage": 50,
       "buybackPricePerGram": 974649,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -589,7 +400,7 @@
       "purityPercentage": 45.8,
       "buybackPricePerGram": 893250,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -598,7 +409,7 @@
       "purityPercentage": 41.7,
       "buybackPricePerGram": 811824,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -607,7 +418,7 @@
       "purityPercentage": 37.5,
       "buybackPricePerGram": 731567,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -616,7 +427,7 @@
       "purityPercentage": 33.3,
       "buybackPricePerGram": 649233,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -625,7 +436,7 @@
       "purityPercentage": 29.2,
       "buybackPricePerGram": 568606,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -634,7 +445,7 @@
       "purityPercentage": 25,
       "buybackPricePerGram": 484990,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
     },
     {
       "storeId": "queenemas",
@@ -643,7 +454,151 @@
       "purityPercentage": 20.8,
       "buybackPricePerGram": 406471,
       "sourceUpdatedAt": null,
-      "scrapedAt": "2026-12-07T12:00:16.826Z"
+      "scrapedAt": "2026-12-08T01:00:24.193Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 24,
+      "purityPercentage": 99.9,
+      "buybackPricePerGram": 2137000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 24,
+      "purityPercentage": 99,
+      "buybackPricePerGram": 2127000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 23,
+      "purityPercentage": 95.8,
+      "buybackPricePerGram": 1869000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 22,
+      "purityPercentage": 91.6,
+      "buybackPricePerGram": 1788000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 21,
+      "purityPercentage": 87.5,
+      "buybackPricePerGram": 1709000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 20,
+      "purityPercentage": 83.3,
+      "buybackPricePerGram": 1627000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 19,
+      "purityPercentage": 79.2,
+      "buybackPricePerGram": 1546000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 18,
+      "purityPercentage": 75,
+      "buybackPricePerGram": 1467000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 17,
+      "purityPercentage": 70.8,
+      "buybackPricePerGram": 1386000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 16,
+      "purityPercentage": 66.7,
+      "buybackPricePerGram": 1305000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 15,
+      "purityPercentage": 62.5,
+      "buybackPricePerGram": 1225000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 14,
+      "purityPercentage": 58.5,
+      "buybackPricePerGram": 1144000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 13,
+      "purityPercentage": 54.2,
+      "buybackPricePerGram": 1063000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 12,
+      "purityPercentage": 50,
+      "buybackPricePerGram": 984000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 11,
+      "purityPercentage": 45.8,
+      "buybackPricePerGram": 903000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
+    },
+    {
+      "storeId": "nanogold",
+      "storeName": "Nano Gold & Silver",
+      "karat": 10,
+      "purityPercentage": 41.7,
+      "buybackPricePerGram": 821000,
+      "sourceUpdatedAt": null,
+      "scrapedAt": "2026-12-08T01:00:38.826Z"
     },
     {
       "storeId": "haloemas",
@@ -652,7 +607,7 @@
       "purityPercentage": null,
       "buybackPricePerGram": 2085590,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -661,7 +616,7 @@
       "purityPercentage": null,
       "buybackPricePerGram": 2075484,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -670,7 +625,7 @@
       "purityPercentage": null,
       "buybackPricePerGram": 1850008,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -679,7 +634,7 @@
       "purityPercentage": 95.8,
       "buybackPricePerGram": 1826133,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -688,7 +643,7 @@
       "purityPercentage": 91.6,
       "buybackPricePerGram": 1746400,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -697,7 +652,7 @@
       "purityPercentage": 87.5,
       "buybackPricePerGram": 1668900,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -706,7 +661,7 @@
       "purityPercentage": 83.3,
       "buybackPricePerGram": 1588550,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -715,7 +670,7 @@
       "purityPercentage": 79.2,
       "buybackPricePerGram": 1508234,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -724,7 +679,7 @@
       "purityPercentage": 75,
       "buybackPricePerGram": 1430500,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -733,7 +688,7 @@
       "purityPercentage": 70.8,
       "buybackPricePerGram": 1350555,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -742,7 +697,7 @@
       "purityPercentage": 66.7,
       "buybackPricePerGram": 1270500,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -751,7 +706,7 @@
       "purityPercentage": 62.5,
       "buybackPricePerGram": 1192685,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -760,7 +715,7 @@
       "purityPercentage": 58.5,
       "buybackPricePerGram": 1112000,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -769,7 +724,7 @@
       "purityPercentage": 54.2,
       "buybackPricePerGram": 1032266,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -778,7 +733,7 @@
       "purityPercentage": 50,
       "buybackPricePerGram": 955008,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -787,7 +742,7 @@
       "purityPercentage": 45.8,
       "buybackPricePerGram": 875019,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -796,7 +751,7 @@
       "purityPercentage": 41.7,
       "buybackPricePerGram": 795701,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -805,7 +760,7 @@
       "purityPercentage": 37.5,
       "buybackPricePerGram": 717155,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -814,7 +769,7 @@
       "purityPercentage": 33.3,
       "buybackPricePerGram": 637008,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -823,7 +778,7 @@
       "purityPercentage": 29.2,
       "buybackPricePerGram": 557222,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -832,7 +787,7 @@
       "purityPercentage": 25,
       "buybackPricePerGram": 479870,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     },
     {
       "storeId": "haloemas",
@@ -841,7 +796,7 @@
       "purityPercentage": 20.8,
       "buybackPricePerGram": 399120,
       "sourceUpdatedAt": "2026-12-04T01:00:00.000Z",
-      "scrapedAt": "2026-12-07T12:00:42.883Z"
+      "scrapedAt": "2026-12-08T01:00:41.865Z"
     }
   ]
 }
