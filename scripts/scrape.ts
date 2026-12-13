@@ -141,17 +141,6 @@ const INDONESIAN_MONTHS: Record<string, number> = {
   sep: 8, september: 8, okt: 9, oktober: 9, nov: 10, november: 10, des: 11, desember: 11,
 };
 
-/** Parses a date-only Indonesian text (e.g. "27 Juli 2026") to an ISO string at midnight WIB (UTC+7). */
-function parseIndonesianDate(text: string): string | null {
-  const match = cleanText(text).match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
-  if (!match) return null;
-  const [, day, monthName, year] = match;
-  const monthIndex = INDONESIAN_MONTHS[monthName.toLowerCase()];
-  if (monthIndex === undefined) return null;
-  const date = new Date(Date.UTC(Number(year), monthIndex, Number(day), -7, 0));
-  return Number.isNaN(date.getTime()) ? null : date.toISOString();
-}
-
 function makeRow(input: Omit<GoldBuybackPrice, "scrapedAt"> & { scrapedAt: string }): GoldBuybackPrice {
   return input;
 }
@@ -299,6 +288,23 @@ async function scrapeQueenemas(): Promise<StoreResult> {
   return { storeId, storeName, sourceUrl, status, httpStatus: result.status, error: status === "failed" ? "Tidak ada baris harga yang berhasil dibaca" : null, prices };
 }
 
+const goemasRatesSchema = z.object({
+  sell_rate: z.coerce.number().positive(),
+  created_at: z.string().nullish(),
+});
+const goemasUnitsSchema = z.array(z.object({ name: z.string(), murni: z.coerce.number().positive() }));
+
+/** Returns the JSON value assigned in an inline script, e.g. `let rates = {...};`. */
+function extractJsLiteral(html: string, name: string): unknown {
+  const match = html.match(new RegExp(`\\b(?:let|const|var)\\s+${name}\\s*=\\s*([[{][\\s\\S]*?[\\]}])\\s*;`));
+  if (!match) return undefined;
+  try {
+    return JSON.parse(match[1]);
+  } catch {
+    return undefined;
+  }
+}
+
 async function scrapeGoemas(): Promise<StoreResult> {
   const storeId = "goemas";
   const storeName = "Goemas";
@@ -308,27 +314,35 @@ async function scrapeGoemas(): Promise<StoreResult> {
     return { storeId, storeName, sourceUrl, status: "failed", httpStatus: result.status, error: result.error, prices: [] };
   }
 
-  const $ = cheerio.load(result.html);
+  // Goemas no longer renders a price table: the page embeds `let rates = {...}` (the
+  // per-gram rate for pure gold) and `let unitList = [...]` (each karat's purity in
+  // per mille, "murni"), and its calculator prices 1 g as sell_rate * murni / 1000.
+  const rates = goemasRatesSchema.safeParse(extractJsLiteral(result.html, "rates"));
+  const units = goemasUnitsSchema.safeParse(extractJsLiteral(result.html, "unitList"));
+  if (!rates.success || !units.success) {
+    return { storeId, storeName, sourceUrl, status: "failed", httpStatus: result.status, error: "Data harga (rates/unitList) tidak ditemukan di halaman", prices: [] };
+  }
+
   const scrapedAt = new Date().toISOString();
-  const sourceUpdatedAt = parseIndonesianDate($("#price_gold .text-primary").first().text());
-  // Jewelry buyback rows read "8 K - Jenis Emas Segala Kondisi"; coin/bar products use a
-  // different label and are excluded (perhiasan only).
-  const jewelryRowPattern = /^(\d{1,2})\s*K\s*-\s*Jenis Emas/i;
+  const updatedAt = new Date(rates.data.created_at ?? "");
+  const sourceUpdatedAt = Number.isNaN(updatedAt.getTime()) ? null : updatedAt.toISOString();
+  // Jewelry buyback units read "8 K - Jenis Emas Segala Kondisi"; bars ("24 K - LM : ...")
+  // use a different label and are excluded (perhiasan only).
+  const jewelryUnitPattern = /^(\d{1,2})\s*K\s*-\s*Jenis Emas/i;
 
   const prices: GoldBuybackPrice[] = [];
-  $("#price_gold table tbody tr").each((_, el) => {
-    const cells = $(el).find("td");
-    if (cells.length < 2) return;
-    const match = cleanText($(cells[0]).text()).match(jewelryRowPattern);
-    if (!match) return;
+  for (const unit of units.data) {
+    const match = cleanText(unit.name).match(jewelryUnitPattern);
+    if (!match) continue;
     const karat = Number(match[1]);
-    if (!Number.isInteger(karat) || karat < 1 || karat > 24) return;
+    if (!Number.isInteger(karat) || karat < 1 || karat > 24) continue;
     prices.push(makeRow({
       storeId, storeName, karat, purityPercentage: percentageFromKarat(karat),
-      buybackPricePerGram: parseRupiah(cleanText($(cells[1]).text())),
+      buybackPricePerGram: Math.trunc((rates.data.sell_rate * unit.murni) / 1000),
       sourceUpdatedAt, scrapedAt,
     }));
-  });
+  }
+  prices.sort((x, y) => (x.karat ?? 0) - (y.karat ?? 0));
 
   const status = statusFromRows(prices);
   return { storeId, storeName, sourceUrl, status, httpStatus: result.status, error: status === "failed" ? "Tidak ada baris harga yang berhasil dibaca" : null, prices };
