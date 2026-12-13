@@ -18,6 +18,8 @@ const OUTPUT_PATH = path.join(DATA_DIR, "gold-buyback-prices.json");
 const USER_AGENT = "GoldBuybackPricesBot/1.0";
 const REQUEST_TIMEOUT_MS = 10_000;
 const DELAY_BETWEEN_REQUESTS_MS = 1_500;
+// Raja Emas (its widget page and the Google Sheets CSV behind it) is often slow to respond.
+const RAJAEMAS_FETCH_OPTIONS = { timeoutMs: 30_000, retries: 2 };
 
 // ---------------------------------------------------------------------------
 // Types
@@ -55,9 +57,11 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchPage(url: string): Promise<{ ok: boolean; status: number | null; html: string | null; error: string | null }> {
+type FetchResult = { ok: boolean; status: number | null; html: string | null; error: string | null };
+
+async function fetchOnce(url: string, timeoutMs: number): Promise<FetchResult> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const response = await fetch(url, {
       signal: controller.signal,
@@ -73,6 +77,24 @@ async function fetchPage(url: string): Promise<{ ok: boolean; status: number | n
   } finally {
     clearTimeout(timer);
   }
+}
+
+/**
+ * Fetches a page. `retries` re-attempts only network errors/timeouts and 5xx
+ * responses (not 403/404, which won't change on retry), waiting between tries.
+ */
+async function fetchPage(
+  url: string,
+  { timeoutMs = REQUEST_TIMEOUT_MS, retries = 0 }: { timeoutMs?: number; retries?: number } = {},
+): Promise<FetchResult> {
+  let result = await fetchOnce(url, timeoutMs);
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    const retryable = result.status === null || result.status >= 500;
+    if (result.ok || !retryable) break;
+    await sleep(DELAY_BETWEEN_REQUESTS_MS * attempt);
+    result = await fetchOnce(url, timeoutMs);
+  }
+  return result;
 }
 
 function cleanText(text: string): string {
@@ -200,7 +222,7 @@ async function scrapeRajaemas(): Promise<StoreResult> {
   const widgetUrl = "https://rajaemasindonesia.co.id/wp-content/plugins/rajaemas-live-price-table/preview-demo.html";
   const regionPattern = /sumatera/i;
 
-  const widget = await fetchPage(widgetUrl);
+  const widget = await fetchPage(widgetUrl, RAJAEMAS_FETCH_OPTIONS);
   if (!widget.ok || !widget.html) {
     const message = widget.status === 403 ? "Diblokir oleh proteksi keamanan situs (403)" : widget.error;
     return { storeId, storeName, sourceUrl, status: "failed", httpStatus: widget.status, error: message, prices: [] };
@@ -215,7 +237,7 @@ async function scrapeRajaemas(): Promise<StoreResult> {
   }
 
   await sleep(DELAY_BETWEEN_REQUESTS_MS);
-  const csv = await fetchPage(csvUrl);
+  const csv = await fetchPage(csvUrl, RAJAEMAS_FETCH_OPTIONS);
   if (!csv.ok || !csv.html) {
     return { storeId, storeName, sourceUrl, status: "failed", httpStatus: csv.status, error: csv.error ?? "Gagal mengambil data harga", prices: [] };
   }
