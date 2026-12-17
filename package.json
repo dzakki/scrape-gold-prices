@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "scrape": "tsx scripts/scrape.ts"
+    "scrape": "tsx scripts/scrape.ts",
+    "scrape:spot": "tsx scripts/scrape-spot.ts"
   },
   "dependencies": {
     "cheerio": "^1.2.0",

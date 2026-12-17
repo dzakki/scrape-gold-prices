@@ -1,0 +1,233 @@
+{
+  "generatedAt": "2026-12-17T11:01:22.086Z",
+  "unit": "gram",
+  "gramsPerTroyOunce": 31.1034768,
+  "current": {
+    "pricePerGram": {
+      "usd": 118.19,
+      "idr": 2176191
+    },
+    "pricePerOunceUsd": 3676.25,
+    "usdToIdr": 18412,
+    "exchangeRateDate": "2026-12-16",
+    "sourceUpdatedAt": "2026-12-17T11:01:07Z",
+    "dataSource": {
+      "price": {
+        "name": "gold-api.com",
+        "url": "https://api.gold-api.com/price/XAU",
+        "description": "Harga spot emas XAU/USD per troy ounce"
+      },
+      "exchangeRate": {
+        "name": "Frankfurter",
+        "url": "https://api.frankfurter.app/latest?from=USD&to=IDR",
+        "description": "Kurs referensi ECB USD→IDR tanggal 2026-12-16"
+      }
+    }
+  },
+  "yearly": [
+    {
+      "year": 2021,
+      "isYearToDate": false,
+      "closeDate": "2021-12-31",
+      "closePerGram": {
+        "usd": 58.79,
+        "idr": 835712
+      },
+      "averagePerGram": {
+        "usd": 57.84,
+        "idr": 827556
+      },
+      "highPerGram": {
+        "usd": 62.84,
+        "idr": 876826
+      },
+      "lowPerGram": {
+        "usd": 53.95,
+        "idr": 774707
+      },
+      "tradingDays": 252,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "isYearToDate": false,
+      "closeDate": "2022-12-30",
+      "closePerGram": {
+        "usd": 58.71,
+        "idr": 909358
+      },
+      "averagePerGram": {
+        "usd": 58.04,
+        "idr": 861082
+      },
+      "highPerGram": {
+        "usd": 65.69,
+        "idr": 943295
+      },
+      "lowPerGram": {
+        "usd": 52.43,
+        "idr": 796023
+      },
+      "tradingDays": 251,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "isYearToDate": false,
+      "closeDate": "2023-12-29",
+      "closePerGram": {
+        "usd": 66.61,
+        "idr": 1029590
+      },
+      "averagePerGram": {
+        "usd": 62.84,
+        "idr": 957805
+      },
+      "highPerGram": {
+        "usd": 67.29,
+        "idr": 1040366
+      },
+      "lowPerGram": {
+        "usd": 58.42,
+        "idr": 889754
+      },
+      "tradingDays": 251,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "isYearToDate": false,
+      "closeDate": "2024-12-31",
+      "closePerGram": {
+        "usd": 84.91,
+        "idr": 1374780
+      },
+      "averagePerGram": {
+        "usd": 77.31,
+        "idr": 1225759
+      },
+      "highPerGram": {
+        "usd": 90.05,
+        "idr": 1412670
+      },
+      "lowPerGram": {
+        "usd": 64.44,
+        "idr": 1005518
+      },
+      "tradingDays": 252,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "isYearToDate": false,
+      "closeDate": "2025-12-31",
+      "closePerGram": {
+        "usd": 139.57,
+        "idr": 2333046
+      },
+      "averagePerGram": {
+        "usd": 111.44,
+        "idr": 1838622
+      },
+      "highPerGram": {
+        "usd": 146.37,
+        "idr": 2451304
+      },
+      "lowPerGram": {
+        "usd": 85.12,
+        "idr": 1374366
+      },
+      "tradingDays": 252,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    },
+    {
+      "year": 2026,
+      "isYearToDate": true,
+      "closeDate": "2026-12-17",
+      "closePerGram": {
+        "usd": 118.83,
+        "idr": 2187823
+      },
+      "averagePerGram": {
+        "usd": 142.12,
+        "idr": 2494689
+      },
+      "highPerGram": {
+        "usd": 170.99,
+        "idr": 2881947
+      },
+      "lowPerGram": {
+        "usd": 113.02,
+        "idr": 2064134
+      },
+      "tradingDays": 242,
+      "dataSource": {
+        "price": {
+          "name": "Yahoo Finance",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=10y&interval=1d",
+          "description": "GC=F — harga penutupan harian futures emas COMEX (USD/troy ounce)"
+        },
+        "exchangeRate": {
+          "name": "Frankfurter",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-17?from=USD&to=IDR",
+          "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
+        }
+      }
+    }
+  ]
+}

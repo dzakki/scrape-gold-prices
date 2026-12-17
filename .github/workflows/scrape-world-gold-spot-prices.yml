@@ -1,0 +1,36 @@
+name: Scrape world gold spot prices
+
+on:
+  workflow_dispatch: # manual trigger from GitHub UI
+
+concurrency:
+  group: scrape-world-gold-spot-prices
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run spot price scraper
+        run: npm run scrape:spot
+
+      - name: Commit updated data
+        run: |
+          git config user.name "gold-buyback-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/world-gold-spot-prices.json
+          git diff --cached --quiet || git commit -m "chore: update world gold spot price data [skip ci]"
+          # main may have moved during the run; rebase onto it, keeping this run's fresh data on conflict.
+          git pull --rebase -X theirs
+          git push
