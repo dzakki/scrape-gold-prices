@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:45:10.098Z",
+  "generatedAt": "2026-12-26T01:45:10.596Z",
   "unit": "gram",
   "gramsPerTroyOunce": 31.1034768,
   "current": {
@@ -10,7 +10,7 @@
     "pricePerOunceUsd": 3636.98999,
     "usdToIdr": 18429,
     "exchangeRateDate": "2026-12-24",
-    "sourceUpdatedAt": "2026-12-25T05:44:41Z",
+    "sourceUpdatedAt": "2026-12-26T01:44:43Z",
     "dataSource": {
       "price": {
         "name": "gold-api.com",
@@ -54,7 +54,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
@@ -88,7 +88,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
@@ -122,7 +122,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
@@ -156,7 +156,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
@@ -190,7 +190,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
@@ -224,7 +224,7 @@
         },
         "exchangeRate": {
           "name": "Frankfurter",
-          "url": "https://api.frankfurter.app/2020-12-20..2026-12-25?from=USD&to=IDR",
+          "url": "https://api.frankfurter.app/2020-12-20..2026-12-26?from=USD&to=IDR",
           "description": "Kurs referensi ECB USD→IDR; hari tanpa kurs memakai kurs hari kerja sebelumnya"
         }
       }
