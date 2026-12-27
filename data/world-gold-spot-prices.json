@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:45:11.360Z",
+  "generatedAt": "2026-12-27T05:45:10.695Z",
   "unit": "gram",
   "gramsPerTroyOunce": 31.1034768,
   "current": {
@@ -10,7 +10,7 @@
     "pricePerOunceUsd": 3636.98999,
     "usdToIdr": 18429,
     "exchangeRateDate": "2026-12-24",
-    "sourceUpdatedAt": "2026-12-27T01:44:45Z",
+    "sourceUpdatedAt": "2026-12-27T05:44:45Z",
     "dataSource": {
       "price": {
         "name": "gold-api.com",
