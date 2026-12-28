@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-28T01:45:11.334Z",
+  "generatedAt": "2026-12-28T05:45:11.956Z",
   "unit": "gram",
   "gramsPerTroyOunce": 31.1034768,
   "current": {
     "pricePerGram": {
-      "usd": 116.39,
-      "idr": 2144937
+      "usd": 115.93,
+      "idr": 2136536
     },
-    "pricePerOunceUsd": 3620.110107,
+    "pricePerOunceUsd": 3605.929932,
     "usdToIdr": 18429,
     "exchangeRateDate": "2026-12-24",
-    "sourceUpdatedAt": "2026-12-28T01:44:47Z",
+    "sourceUpdatedAt": "2026-12-28T05:44:47Z",
     "dataSource": {
       "price": {
         "name": "gold-api.com",
@@ -200,12 +200,12 @@
       "isYearToDate": true,
       "closeDate": "2026-12-28",
       "closePerGram": {
-        "usd": 116.88,
-        "idr": 2153937
+        "usd": 116.11,
+        "idr": 2139836
       },
       "averagePerGram": {
         "usd": 141.51,
-        "idr": 2486550
+        "idr": 2486493
       },
       "highPerGram": {
         "usd": 170.99,
